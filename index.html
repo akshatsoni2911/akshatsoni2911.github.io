@@ -25,256 +25,82 @@
     color: var(--text);
     overflow-x: hidden;
   }
-  #bg-3d {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-  }
+  #bg-3d { position: fixed; inset: 0; z-index: -1; }
   .cursor-glow {
-    position: fixed;
-    width: 320px;
-    height: 320px;
-    border-radius: 50%;
+    position: fixed; width: 320px; height: 320px; border-radius: 50%;
     background: radial-gradient(circle, rgba(56,189,248,0.15), transparent 65%);
-    pointer-events: none;
-    z-index: 0;
-    transform: translate(-50%, -50%);
+    pointer-events: none; z-index: 0; transform: translate(-50%, -50%);
   }
-  .wrap {
-    position: relative;
-    z-index: 1;
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 56px 22px 90px;
-  }
-  .hero {
-    min-height: 74vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
+  .wrap { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto; padding: 56px 22px 90px; }
+  .hero { min-height: 68vh; display: flex; flex-direction: column; justify-content: center; }
   .badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    width: fit-content;
-    padding: 6px 14px;
-    border-radius: 999px;
-    border: 1px solid rgba(56,189,248,0.35);
-    background: rgba(56,189,248,0.08);
-    color: var(--cyan);
-    font-size: 0.82rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    margin-bottom: 18px;
+    display: inline-flex; align-items: center; gap: 8px; width: fit-content;
+    padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(56,189,248,0.35);
+    background: rgba(56,189,248,0.08); color: var(--cyan); font-size: 0.82rem;
+    letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 18px;
   }
-  .pulse-dot {
-    width: 8px; height: 8px; border-radius: 50%;
-    background: var(--green);
-    box-shadow: 0 0 12px var(--green);
-    animation: pulse 1.8s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.45; transform: scale(0.75); }
-  }
+  .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 12px var(--green); animation: pulse 1.8s infinite; }
+  @keyframes pulse { 0%,100% { opacity:1; transform:scale(1);} 50% { opacity:.45; transform:scale(.75);} }
   h1 {
-    font-size: clamp(2.4rem, 6vw, 4.3rem);
-    line-height: 1.05;
-    margin: 0 0 16px;
+    font-size: clamp(2.4rem, 6vw, 4.3rem); line-height: 1.05; margin: 0 0 16px;
     background: linear-gradient(110deg, #ffffff 15%, var(--cyan) 55%, var(--violet) 95%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   }
-  .subtitle {
-    font-size: 1.1rem;
-    color: var(--muted);
-    max-width: 720px;
-    margin: 0 0 26px;
-  }
-  .cta-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 28px;
-  }
+  .subtitle { font-size: 1.1rem; color: var(--muted); max-width: 720px; margin: 0 0 26px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
   .btn {
-    text-decoration: none;
-    padding: 12px 20px;
-    border-radius: 12px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    transition: transform 0.2s, box-shadow 0.2s;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
+    text-decoration: none; padding: 12px 20px; border-radius: 12px; font-weight: 600;
+    font-size: 0.95rem; transition: transform .2s, box-shadow .2s;
+    display: inline-flex; align-items: center; gap: 8px;
   }
-  .btn-primary {
-    background: linear-gradient(135deg, var(--cyan), var(--violet));
-    color: #041022;
-    box-shadow: 0 10px 30px rgba(56,189,248,0.28);
-  }
-  .btn-ghost {
-    border: 1px solid var(--border);
-    color: var(--text);
-    background: rgba(15,23,42,0.55);
-  }
+  .btn-primary { background: linear-gradient(135deg, var(--cyan), var(--violet)); color: #041022; box-shadow: 0 10px 30px rgba(56,189,248,0.28); }
+  .btn-ghost { border: 1px solid var(--border); color: var(--text); background: rgba(15,23,42,0.55); }
   .btn:hover { transform: translateY(-2px) scale(1.02); }
 
-  .bento {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    gap: 18px;
-    margin: 26px 0 54px;
-  }
+  .bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; margin: 26px 0 54px; }
   .card3d {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 22px;
-    backdrop-filter: blur(12px);
-    transform-style: preserve-3d;
-    transition: border-color 0.25s, box-shadow 0.25s;
-    will-change: transform;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 18px;
+    padding: 22px; backdrop-filter: blur(12px); transform-style: preserve-3d;
+    transition: border-color .25s, box-shadow .25s; will-change: transform;
   }
-  .card3d:hover {
-    border-color: rgba(56,189,248,0.6);
-    box-shadow: 0 18px 40px rgba(0,0,0,0.45);
-  }
-  .stat {
-    grid-column: span 3;
-    text-align: center;
-    padding: 20px 12px;
-  }
-  .stat .num {
-    font-size: 2rem;
-    font-weight: 800;
-    color: var(--cyan);
-  }
-  .stat .label {
-    font-size: 0.82rem;
-    color: var(--muted);
-    margin-top: 4px;
-  }
+  .card3d:hover { border-color: rgba(56,189,248,0.6); box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
+  .stat { grid-column: span 3; text-align: center; padding: 20px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--cyan); }
+  .stat .label { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
   .span-12 { grid-column: span 12; }
   .span-7 { grid-column: span 7; }
   .span-5 { grid-column: span 5; }
   .span-6 { grid-column: span 6; }
 
-  .section-title {
-    font-size: 1.45rem;
-    margin: 48px 0 18px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .section-title::before {
-    content: "";
-    width: 10px; height: 10px; border-radius: 3px;
-    background: linear-gradient(135deg, var(--cyan), var(--violet));
-  }
+  .section-title { font-size: 1.45rem; margin: 48px 0 18px; display: flex; align-items: center; gap: 10px; }
+  .section-title::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: linear-gradient(135deg, var(--cyan), var(--violet)); }
 
-  .terminal {
-    background: #070b17;
-    border: 1px solid #1e293b;
-    border-radius: 14px;
-    overflow: hidden;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 0.9rem;
-  }
-  .term-bar {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    padding: 10px 14px;
-    background: #0b1224;
-    border-bottom: 1px solid #1e293b;
-  }
+  .terminal { background: #070b17; border: 1px solid #1e293b; border-radius: 14px; overflow: hidden; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9rem; }
+  .term-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; background: #0b1224; border-bottom: 1px solid #1e293b; }
   .dot { width: 11px; height: 11px; border-radius: 50%; }
-  .dot.r { background: #ff5f56; }
-  .dot.y { background: #ffbd2e; }
-  .dot.g { background: #27c93f; }
-  .term-body {
-    padding: 16px;
-    min-height: 210px;
-    white-space: pre-wrap;
-    color: #cfe0ff;
-  }
-  .q-btns {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    padding: 0 16px 16px;
-  }
-  .q-btn {
-    background: #111c36;
-    border: 1px solid #26385f;
-    color: #cfe0ff;
-    padding: 8px 12px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 0.82rem;
-  }
+  .dot.r { background: #ff5f56; } .dot.y { background: #ffbd2e; } .dot.g { background: #27c93f; }
+  .term-body { padding: 16px; min-height: 210px; white-space: pre-wrap; color: #cfe0ff; }
+  .q-btns { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 16px; }
+  .q-btn { background: #111c36; border: 1px solid #26385f; color: #cfe0ff; padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.82rem; }
   .q-btn:hover { border-color: var(--cyan); color: #fff; }
 
-  .flow {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    margin-top: 12px;
-  }
-  .node {
-    padding: 8px 12px;
-    border-radius: 10px;
-    background: rgba(56,189,248,0.1);
-    border: 1px solid rgba(56,189,248,0.32);
-    font-size: 0.82rem;
-    color: #dbeafe;
-  }
+  .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+  .node { padding: 8px 12px; border-radius: 10px; background: rgba(56,189,248,0.1); border: 1px solid rgba(56,189,248,0.32); font-size: 0.82rem; color: #dbeafe; }
   .arrow { color: var(--muted); }
 
-  video {
-    width: 100%;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-    background: #000;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.92rem;
-    margin-top: 12px;
-  }
-  th, td {
-    padding: 9px 10px;
-    border-bottom: 1px solid rgba(148,163,184,0.18);
-    text-align: left;
-  }
+  video { width: 100%; border-radius: 12px; border: 1px solid var(--border); background: #000; }
+  .cert-frame { width: 100%; height: 320px; border-radius: 10px; border: 1px solid var(--border); margin-top: 12px; background: #fff; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin-top: 12px; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid rgba(148,163,184,0.18); text-align: left; }
   th { color: var(--muted); }
   a { color: var(--cyan); }
-  .tag {
-    display: inline-block;
-    padding: 4px 10px;
-    margin: 3px 5px 3px 0;
-    border-radius: 999px;
-    background: rgba(139,92,246,0.14);
-    border: 1px solid rgba(139,92,246,0.35);
-    font-size: 0.8rem;
-    color: #e9d5ff;
-  }
+  .tag { display: inline-block; padding: 4px 10px; margin: 3px 5px 3px 0; border-radius: 999px; background: rgba(139,92,246,0.14); border: 1px solid rgba(139,92,246,0.35); font-size: 0.8rem; color: #e9d5ff; }
   .muted { color: var(--muted); }
-  footer {
-    margin-top: 60px;
-    padding-top: 22px;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 0.88rem;
-  }
-  @media (max-width: 820px) {
-    .stat { grid-column: span 6; }
-    .span-7, .span-5, .span-6 { grid-column: span 12; }
-  }
+  .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+  .contact-item { background: rgba(56,189,248,0.06); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+  .contact-item a { text-decoration: none; font-weight: 600; }
+  footer { margin-top: 60px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+  @media (max-width: 820px) { .stat { grid-column: span 6; } .span-7, .span-5, .span-6 { grid-column: span 12; } }
 </style>
 </head>
 <body>
@@ -292,26 +118,15 @@
     <div class="cta-row">
       <a class="btn btn-primary" href="https://github.com/akshatsoni2911/doccite-rag-v2" target="_blank">View doccite-rag-v2 Repo</a>
       <a class="btn btn-ghost" href="https://github.com/akshatsoni2911/doccite-rag-v2/blob/main/evals/report.md" target="_blank">Read Eval Report</a>
-      <a class="btn btn-ghost" href="https://github.com/akshatsoni2911" target="_blank">GitHub Profile</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/akshatsoni2911" target="_blank">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/akshatsoni2911" target="_blank">GitHub</a>
     </div>
 
     <div class="bento">
-      <div class="card3d stat">
-        <div class="num" data-target="93.3">0%</div>
-        <div class="label">Retrieval Hit@8</div>
-      </div>
-      <div class="card3d stat">
-        <div class="num" data-target="93.3">0%</div>
-        <div class="label">Unanswerable Refusal</div>
-      </div>
-      <div class="card3d stat">
-        <div class="num" data-target="100">0%</div>
-        <div class="label">Citation Rate</div>
-      </div>
-      <div class="card3d stat">
-        <div class="num" data-target="3.0" data-suffix="s">0s</div>
-        <div class="label">p50 Latency</div>
-      </div>
+      <div class="card3d stat"><div class="num" data-target="93.3">0%</div><div class="label">Retrieval Hit@8</div></div>
+      <div class="card3d stat"><div class="num" data-target="93.3">0%</div><div class="label">Unanswerable Refusal</div></div>
+      <div class="card3d stat"><div class="num" data-target="100">0%</div><div class="label">Citation Rate</div></div>
+      <div class="card3d stat"><div class="num" data-target="3.0" data-suffix="s">0s</div><div class="label">p50 Latency</div></div>
     </div>
   </section>
 
@@ -368,17 +183,21 @@
     </div>
   </div>
 
-  <h2 class="section-title">Experience &amp; Certifications</h2>
+  <h2 class="section-title">Experience &amp; Certificates</h2>
   <div class="bento">
     <div class="card3d span-6">
       <h3>AI &amp; Prompt Engineering Internship</h3>
       <p class="muted">TechnoGuide Infosoft Pvt. Ltd. · 06–20 July 2026 (15 days)</p>
       <p>Ref: CERTI/2026/SPEC/03. Covered Python, data preprocessing, LLM API integration, prompt engineering (zero-shot, few-shot, chain-of-thought), and structured JSON output parsing.</p>
+      <iframe class="cert-frame" src="cert_technoguide.pdf" title="TechnoGuide Certificate"></iframe>
+      <p><a href="cert_technoguide.pdf" target="_blank">Open full TechnoGuide certificate (PDF) →</a></p>
     </div>
     <div class="card3d span-6">
       <h3>SAP Code Unnati Foundation Course</h3>
       <p class="muted">Edunet Foundation · 2024–2025 · ID: CU26_16501</p>
       <p>Python Programming, Data Analysis with Python, Artificial Intelligence, and SAP Conversational AI Chatbot.</p>
+      <iframe class="cert-frame" src="cert_sap.pdf" title="SAP Code Unnati Certificate"></iframe>
+      <p><a href="cert_sap.pdf" target="_blank">Open full SAP Code Unnati certificate (PDF) →</a></p>
     </div>
   </div>
 
@@ -406,8 +225,30 @@
     </div>
   </div>
 
+  <h2 class="section-title">Contact</h2>
+  <div class="card3d">
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="muted">Email</div>
+        <a href="mailto:akshatsoni468@gmail.com">akshatsoni468@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <div class="muted">Phone</div>
+        <a href="tel:+919510351986">+91 9510351986</a>
+      </div>
+      <div class="contact-item">
+        <div class="muted">LinkedIn</div>
+        <a href="https://www.linkedin.com/in/akshatsoni2911" target="_blank">linkedin.com/in/akshatsoni2911</a>
+      </div>
+      <div class="contact-item">
+        <div class="muted">GitHub</div>
+        <a href="https://github.com/akshatsoni2911" target="_blank">github.com/akshatsoni2911</a>
+      </div>
+    </div>
+  </div>
+
   <footer>
-    © 2026 Akshat Rajankumar Soni · Built with GitHub Pages · <a href="mailto:akshatedunet@gmail.com">akshatedunet@gmail.com</a>
+    © 2026 Akshat Rajankumar Soni · Built with GitHub Pages
   </footer>
 </div>
 
@@ -433,11 +274,7 @@ for (let i = 0; i < nodeCount; i++) {
 }
 const geo = new THREE.BufferGeometry();
 geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-const points = new THREE.Points(
-  geo,
-  new THREE.PointsMaterial({ color: 0x38bdf8, size: 0.34, transparent: true, opacity: 0.85 })
-);
-group.add(points);
+group.add(new THREE.Points(geo, new THREE.PointsMaterial({ color: 0x38bdf8, size: 0.34, transparent: true, opacity: 0.85 })));
 
 const linePositions = [];
 for (let i = 0; i < nodeCount; i++) {
@@ -455,10 +292,7 @@ for (let i = 0; i < nodeCount; i++) {
 }
 const lineGeo = new THREE.BufferGeometry();
 lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
-group.add(new THREE.LineSegments(
-  lineGeo,
-  new THREE.LineBasicMaterial({ color: 0x6366f1, transparent: true, opacity: 0.22 })
-));
+group.add(new THREE.LineSegments(lineGeo, new THREE.LineBasicMaterial({ color: 0x6366f1, transparent: true, opacity: 0.22 })));
 
 let mouseX = 0, mouseY = 0;
 window.addEventListener('mousemove', (e) => {
@@ -510,10 +344,7 @@ function runCounters() {
     let cur = 0;
     const timer = setInterval(() => {
       cur += target / 45;
-      if (cur >= target) {
-        cur = target;
-        clearInterval(timer);
-      }
+      if (cur >= target) { cur = target; clearInterval(timer); }
       el.textContent = cur.toFixed(decimals) + suffix;
     }, 24);
   });
@@ -546,7 +377,6 @@ A: I cannot answer this from the provided manuals.
 Sources: top-8 retrieved chunks had no matching Apple Watch manual (only 3 manuals indexed)
 Refused: True | Safety behavior verified`
 };
-
 function showDemo(key) {
   const out = document.getElementById('term-out');
   const text = demos[key];
