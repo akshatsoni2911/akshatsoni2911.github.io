@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Akshat Soni - Resume</title>
+<style>
+  @page { size: A4; margin: 0.45in; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    font-size: 13.2px;
+    line-height: 1.35;
+  }
+  .page { max-width: 760px; margin: 0 auto; padding: 8px; }
+  h1 { font-size: 22px; margin: 0 0 4px 0; }
+  .contact { font-size: 12.4px; margin-bottom: 8px; line-height: 1.45; }
+  .contact a { color: #000; text-decoration: underline; }
+  h2 {
+    font-size: 12.8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1.5px solid #000;
+    padding-bottom: 2px;
+    margin: 10px 0 5px 0;
+  }
+  .role { font-weight: bold; font-size: 13.2px; margin-top: 4px; }
+  .meta { font-size: 12.2px; color: #222; margin-bottom: 2px; }
+  ul { margin: 3px 0 6px 18px; padding: 0; }
+  li { margin-bottom: 2.5px; }
+  p { margin: 3px 0 5px 0; }
+  .skills p { margin: 0 0 2.5px 0; }
+  a { color: #000; text-decoration: underline; }
+  @media print {
+    body { font-size: 12.8px; }
+    .page { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>Akshat Rajankumar Soni</h1>
+  <div class="contact">
+    Anand, Gujarat, India |
+    Phone: <a href="tel:+919510351986">+91 9510351986</a> |
+    Email: <a href="mailto:soniakshat2911@gmail.com">soniakshat2911@gmail.com</a><br/>
+    Portfolio: <a href="https://akshatsoni2911.github.io" target="_blank">akshatsoni2911.github.io</a> |
+    GitHub: <a href="https://github.com/akshatsoni2911" target="_blank">github.com/akshatsoni2911</a> |
+    LinkedIn: <a href="https://www.linkedin.com/in/akshatsoni2911" target="_blank">linkedin.com/in/akshatsoni2911</a>
+  </div>
+
+  <h2>Professional Summary</h2>
+  <p>
+    Computer Science Engineering student focused on Retrieval-Augmented Generation (RAG),
+    Large Language Models (LLMs), prompt engineering, and measurable AI evaluation. Built and
+    benchmarked a hybrid RAG pipeline with grounded page-level citations and refusal handling
+    on 105 benchmark questions. Completed certified training in AI &amp; Prompt Engineering
+    and the SAP Code Unnati Foundation Course.
+  </p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><strong>Languages:</strong> Python, SQL, HTML, CSS, JavaScript (basic)</p>
+    <p><strong>AI / LLM:</strong> Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering (Zero-Shot, Few-Shot, Chain-of-Thought), Gemini API, Structured JSON Output, Pydantic Validation, Hallucination Mitigation, Refusal Handling, Retrieval Evaluation</p>
+    <p><strong>Retrieval / Data:</strong> Hybrid Search, BM25, Dense Embeddings (bge-small-en-v1.5), Reciprocal Rank Fusion (RRF), Sentence-Aware Chunking, pypdf, Pandas, NumPy</p>
+    <p><strong>Tools:</strong> Git, GitHub, GitHub Pages, VS Code, Python Virtual Environments, Environment Variables (.env)</p>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="role">doccite-rag-v2 — Hybrid RAG Pipeline for Technical Manuals</div>
+  <div class="meta">Python, pypdf, rank-bm25, candle-embed, Gemini API, Pydantic, Git/GitHub</div>
+  <ul>
+    <li>Built sentence-aware PDF ingestion and chunking pipeline (485 chunks) over 3 technical manuals (DJI Mavic Pro, Nintendo 2DS XL, Prusa 3D Printer).</li>
+    <li>Implemented hybrid retrieval combining BM25 lexical search and local 384-dim bge-small-en-v1.5 dense embeddings, fused with Reciprocal Rank Fusion (Top-8).</li>
+    <li>Integrated Gemini API answer generation with strict grounding instructions, page-level citations [DOC: filename.pdf | PAGE: X], and explicit refusal when context is missing.</li>
+    <li>Evaluated on 105 questions from public TechManualQA-700 benchmark: achieved 93.3% Retrieval Hit@8, 93.3% unanswerable refusal accuracy, 100% citation rate, and 3.00s p50 latency.</li>
+    <li>Iterated v1 to v2 with sentence-aware chunking and top-8 retrieval; reduced false refusal rate from 18.9% to 16.7%.</li>
+    <li>Repository: <a href="https://github.com/akshatsoni2911/doccite-rag-v2" target="_blank">github.com/akshatsoni2911/doccite-rag-v2</a> |
+        Evaluation Report: <a href="https://github.com/akshatsoni2911/doccite-rag-v2/blob/main/evals/report.md" target="_blank">evals/report.md</a></li>
+  </ul>
+
+  <div class="role">LLM API Prompt &amp; Structured Output Script (Internship Project)</div>
+  <div class="meta">Python, Pandas, NumPy, LLM APIs, JSON Parsing, .env Security</div>
+  <ul>
+    <li>Developed a Python script for tabular data preprocessing (Pandas/NumPy) and LLM API integration with environment-based API key security.</li>
+    <li>Applied zero-shot, few-shot, and chain-of-thought prompting with temperature control and exception handling to parse and validate structured JSON responses.</li>
+  </ul>
+
+  <h2>Internships &amp; Training</h2>
+  <div class="role">AI &amp; Prompt Engineering Intern</div>
+  <div class="meta">TechnoGuide Infosoft Pvt. Ltd., Anand, Gujarat | Jul 2026 (15 days) | Ref: CERTI/2026/SPEC/03</div>
+  <ul>
+    <li>Completed industrial internship on AI &amp; Prompt Engineering Fundamentals covering Python, data preprocessing, LLM API workflows, and structured JSON output handling.</li>
+  </ul>
+
+  <div class="role">SAP Code Unnati Foundation Course</div>
+  <div class="meta">Edunet Foundation (CSR Initiative of SAP) | 2024 – 2025 | Certificate ID: CU26_16501</div>
+  <ul>
+    <li>Completed training in Python Programming, Data Analysis with Python, Artificial Intelligence, and SAP Conversational AI Chatbot.</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="role">Bachelor of Engineering (B.E.) — Computer Science &amp; Engineering</div>
+  <div class="meta">Sardar Patel College of Engineering and Technology, Bakrol | Gujarat Technological University | 2024 – Present</div>
+
+  <div class="role">Diploma in Computer Engineering</div>
+  <div class="meta">Gujarat Technological University | 2019 – 2022 | CGPA: 8.4 / 10</div>
+
+</div>
+</body>
+</html>
